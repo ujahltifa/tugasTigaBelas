@@ -1,0 +1,8 @@
+CARA MENJALANKAN
+1. Nyalakan MySQL (misalnya lewat XAMPP > Start MySQL).
+2. Buka SQLyog, buka database.sql, tekan Ctrl+F9.
+3. Ekstrak ZIP, lalu buka tugasTigaBelas.sln di Visual Studio 2022 atau lebih baru
+   (workload ".NET desktop development").
+4. Tekan F5. Saat pertama kali, perlu internet untuk mengunduh paket MySqlConnector.
+
+Jika koneksi gagal, sesuaikan Uid / Pwd / Port di Model/Koneksi.cs.
